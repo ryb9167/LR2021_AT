@@ -243,9 +243,9 @@ static int apply_lora_config(void)
     st = lr20xx_radio_lora_set_packet_params(g_ctx, &pkt_params);
     if (st != LR20XX_STATUS_OK) return -1;
 
-    /* ===== 接收路径配置 (boost mode) ===== */
+    /* ===== 接收路径配置 (boost mode, 根据 PA_SEL 选择 LF/HF) ===== */
     lr20xx_radio_common_set_rx_path(g_ctx,
-        LR20XX_RADIO_COMMON_RX_PATH_LF,
+        g_state.pa_sel == 0 ? LR20XX_RADIO_COMMON_RX_PATH_LF : LR20XX_RADIO_COMMON_RX_PATH_HF,
         g_state.rx_boost ? LR20XX_RADIO_COMMON_RX_PATH_BOOST_MODE_1
                          : LR20XX_RADIO_COMMON_RX_PATH_BOOST_MODE_NONE);
 
@@ -502,7 +502,7 @@ static void at_dispatch(char *line)
             }
             g_state.rx_boost = (val != 0);
             lr20xx_radio_common_set_rx_path(g_ctx,
-                LR20XX_RADIO_COMMON_RX_PATH_LF,
+                g_state.pa_sel == 0 ? LR20XX_RADIO_COMMON_RX_PATH_LF : LR20XX_RADIO_COMMON_RX_PATH_HF,
                 g_state.rx_boost ? LR20XX_RADIO_COMMON_RX_PATH_BOOST_MODE_1
                                  : LR20XX_RADIO_COMMON_RX_PATH_BOOST_MODE_NONE);
             at_print_param("RXBOOST", g_state.rx_boost ? 1 : 0);

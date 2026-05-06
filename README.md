@@ -126,7 +126,7 @@ AT+CWSW=1                # 开启 CW 模式
 AT+START
 ```
 
-#### 2.4GHz
+#### 2.4GHz CW
 
 ```
 AT+PA_SEL=1              # HF PA (2.4GHz)
@@ -137,9 +137,7 @@ AT+CWSW=1                # 开启 CW 模式
 AT+START
 ```
 
-### 2. TX LoRa 发射模式
-
-#### Sub-GHz (868MHz)
+### 2. Sub-GHz TX (868MHz LoRa 发射)
 
 ```
 AT+FREQ=868000000
@@ -153,7 +151,20 @@ AT+CWSW=0                # 关闭 CW
 AT+START
 ```
 
-#### 2.4GHz
+### 3. Sub-GHz RX (868MHz LoRa 接收)
+
+```
+AT+FREQ=868000000
+AT+SF=7
+AT+BW=125
+AT+CR=1
+AT+RXBOOST=1
+AT+TRSW=1                # RX 模式
+AT+CWSW=0
+AT+START
+```
+
+### 4. 2.4GHz TX (LoRa 发射)
 
 ```
 AT+FREQ=2400000000
@@ -167,22 +178,7 @@ AT+CWSW=0
 AT+START
 ```
 
-### 3. RX LoRa 接收模式
-
-#### Sub-GHz (868MHz)
-
-```
-AT+FREQ=868000000
-AT+SF=7
-AT+BW=125
-AT+CR=1
-AT+RXBOOST=1
-AT+TRSW=1                # RX 模式
-AT+CWSW=0
-AT+START
-```
-
-#### 2.4GHz
+### 5. 2.4GHz RX (LoRa 接收)
 
 ```
 AT+FREQ=2400000000
