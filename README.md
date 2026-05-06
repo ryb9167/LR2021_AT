@@ -114,6 +114,8 @@ west flash
 
 ### 1. CW 连续波模式
 
+#### Sub-GHz (868MHz)
+
 ```
 AT+PA_SEL=0              # LF PA (Sub-GHz)
 AT+PA_LF_DC=6            # 占空比
@@ -124,7 +126,20 @@ AT+CWSW=1                # 开启 CW 模式
 AT+START
 ```
 
+#### 2.4GHz
+
+```
+AT+PA_SEL=1              # HF PA (2.4GHz)
+AT+PA_HF_DC=16           # HF 占空比
+AT+POWER=10              # 10 dBm (HF PA 最大约 12dBm)
+AT+FREQ=2400000000       # 2.4 GHz
+AT+CWSW=1                # 开启 CW 模式
+AT+START
+```
+
 ### 2. TX LoRa 发射模式
+
+#### Sub-GHz (868MHz)
 
 ```
 AT+FREQ=868000000
@@ -138,13 +153,43 @@ AT+CWSW=0                # 关闭 CW
 AT+START
 ```
 
+#### 2.4GHz
+
+```
+AT+FREQ=2400000000
+AT+SF=7
+AT+BW=812                # 2.4GHz 建议 BW≥812kHz
+AT+CR=1
+AT+POWER=10
+AT+PA_SEL=1              # HF PA (2.4GHz)
+AT+TRSW=0                # TX 模式
+AT+CWSW=0
+AT+START
+```
+
 ### 3. RX LoRa 接收模式
+
+#### Sub-GHz (868MHz)
 
 ```
 AT+FREQ=868000000
 AT+SF=7
 AT+BW=125
 AT+CR=1
+AT+RXBOOST=1
+AT+TRSW=1                # RX 模式
+AT+CWSW=0
+AT+START
+```
+
+#### 2.4GHz
+
+```
+AT+FREQ=2400000000
+AT+SF=7
+AT+BW=812
+AT+CR=1
+AT+PA_SEL=1
 AT+RXBOOST=1
 AT+TRSW=1                # RX 模式
 AT+CWSW=0
