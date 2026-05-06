@@ -1,0 +1,13 @@
+# Target labels
+ lr2021_AT
+# Source files and their labels
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/CMakeFiles/lr2021_AT
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/CMakeFiles/lr2021_AT.rule
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/CMakeFiles/lr2021_AT-complete.rule
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-build.rule
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-configure.rule
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-download.rule
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-install.rule
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-mkdir.rule
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-patch.rule
+C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-update.rule

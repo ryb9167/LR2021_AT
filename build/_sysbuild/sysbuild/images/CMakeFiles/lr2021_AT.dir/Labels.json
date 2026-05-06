@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/CMakeFiles/lr2021_AT"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/CMakeFiles/lr2021_AT.rule"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/CMakeFiles/lr2021_AT-complete.rule"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-build.rule"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-configure.rule"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-download.rule"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-install.rule"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-patch.rule"
+		},
+		{
+			"file" : "C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/sysbuild/images/lr2021_AT-prefix/src/lr2021_AT-stamp/lr2021_AT-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"lr2021_AT"
+		],
+		"name" : "lr2021_AT"
+	}
+}

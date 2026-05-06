@@ -1,0 +1,32 @@
+/*
+ * LR2021 SPI Pin Configuration Overlay
+ * SPI00 on D8/D9/D10 (P2.01/P2.02/P2.04)
+ * CS on D3 (P1.07)
+ * Same pin assignment as LR1121_AT
+ */
+
+&pinctrl {
+    lr2021_spi00_default: lr2021_spi00_default {
+        group1 {
+            psels = <NRF_PSEL(SPIM_SCK, 2, 1)>,
+                    <NRF_PSEL(SPIM_MOSI, 2, 2)>,
+                    <NRF_PSEL(SPIM_MISO, 2, 4)>;
+        };
+    };
+
+    lr2021_spi00_sleep: lr2021_spi00_sleep {
+        group1 {
+            psels = <NRF_PSEL(SPIM_SCK, 2, 1)>,
+                    <NRF_PSEL(SPIM_MOSI, 2, 2)>,
+                    <NRF_PSEL(SPIM_MISO, 2, 4)>;
+            low-power-enable;
+        };
+    };
+};
+
+&spi00 {
+    pinctrl-0 = <&lr2021_spi00_default>;
+    pinctrl-1 = <&lr2021_spi00_sleep>;
+    pinctrl-names = "default", "sleep";
+    cs-gpios = <&gpio1 7 (GPIO_ACTIVE_LOW)>;
+};

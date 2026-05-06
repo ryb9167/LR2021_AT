@@ -1,0 +1,7 @@
+default: lr2021_AT
+build_dir: C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build
+domains:
+  - name: lr2021_AT
+    build_dir: C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/lr2021_AT
+flash_order:
+  - lr2021_AT

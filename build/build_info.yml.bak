@@ -1,0 +1,22 @@
+cmake:
+  board:
+    name: 'xiao_nrf54l15'
+    path:
+     - 'C:/ncs/v3.3.0/zephyr/boards/seeed/xiao_nrf54l15'
+    qualifiers: 'nrf54l15/cpuapp'
+    revision: ''
+  images:
+   - name: 'lr2021_AT'
+     source-dir: 'C:/Users/27201/Desktop/LR1121_AT/lr2021_AT'
+     type: 'MAIN'
+  kconfig:
+    files:
+     - 'C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/empty.conf'
+     - 'C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/empty.conf'
+    user-files:
+     - 'C:/Users/27201/Desktop/LR1121_AT/lr2021_AT/build/_sysbuild/empty.conf'
+version: '0.1.0'
+west:
+  command: 'C:\ncs\toolchains\936afb6332\opt\bin\Scripts\west build -b xiao_nrf54l15/nrf54l15/cpuapp -p always'
+  topdir: 'c:\ncs\v3.3.0'
+  version: '1.5.0'
